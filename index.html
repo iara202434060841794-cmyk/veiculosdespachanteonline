@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Estação Lapa | Bar & Restaurante — Lapa, São Paulo</title>
+<meta name="description" content="Estação Lapa Bar e Restaurante — comidas, petiscos e drinks na Lapa de Baixo, São Paulo. Venha nos visitar, peça pelo WhatsApp ou reserve sua mesa." />
+<!-- Structured Data (Restaurant) -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Restaurant",
+  "name":"Estação Lapa Bar e Restaurante",
+  "legalName":"Estacao Lapa Bar e Restaurante LTDA",
+  "url":"https://seu-dominio.com",
+  "image":["https://images.unsplash.com/photo-1541544181206-75c9f1f8fdc6?auto=format&fit=crop&w=1200&q=80"],
+  "telephone":"+551138300000",
+  "email":"ba****@**.com.br",
+  "address":{"@type":"PostalAddress","streetAddress":"Rua Eng Aubertin, 57, Conj 2","addressLocality":"Lapa de Baixo","addressRegion":"SP","postalCode":"05068-070","addressCountry":"BR"},
+  "priceRange":"R$",
+  "servesCuisine":["Brasileira","Petiscos","Drinks"],
+  "openingHours":"Mo-Su 11:00-23:00",
+  "sameAs":[]
+}
+</script>
+
+<style>
+:root{
+  --bg:#fffdf9; --primary:#8b2f1a; --accent:#d2691e; --muted:#6b6b6b; --cta:#25d366;
+  --card:#fff;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:#111;line-height:1.5}
+header{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;padding:2.2rem 1rem;text-align:center}
+header h1{margin:0;font-size:1.9rem}
+header p{margin:.4rem 0 0;color:rgba(255,255,255,0.95)}
+.cta-row{margin-top:1rem;display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+.btn{padding:.8rem 1.1rem;border-radius:999px;text-decoration:none;font-weight:700;display:inline-block}
+.btn-green{background:var(--cta);color:#fff}
+.btn-outline{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.16)}
+.container{max-width:1100px;margin:1.2rem auto;padding:0 1rem}
+.grid{display:grid;gap:1rem}
+.hero-card{background:var(--card);border-radius:12px;padding:1rem;box-shadow:0 8px 30px rgba(139,47,26,0.06);display:flex;gap:1rem;align-items:center}
+.hero-card img{width:220px;height:140px;object-fit:cover;border-radius:10px}
+.section{margin-top:1rem}
+h2{margin:.3rem 0 .5rem}
+.lead{color:var(--muted)}
+.two-col{display:grid;grid-template-columns:1fr 340px;gap:1rem}
+@media(max-width:900px){.two-col{grid-template-columns:1fr}}
+.card{background:var(--card);padding:1rem;border-radius:10px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.8rem}
+.menu-item{background:#fff;border-radius:8px;padding:.6rem;text-align:center;border:1px solid rgba(0,0,0,0.04)}
+.menu-item h3{margin:.4rem 0 .2rem;color:var(--primary)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:.5rem}
+.gallery img{width:100%;height:110px;object-fit:cover;border-radius:8px}
+.contact dl{display:grid;gap:.35rem}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+input,textarea,select{width:100%;padding:.6rem;border-radius:8px;border:1px solid #e6e6e6;font-size:.95rem}
+label{font-weight:600;font-size:.95rem;margin-bottom:.2rem;display:block}
+.small{font-size:.9rem;color:var(--muted)}
+.footer{background:var(--primary);color:#fff;padding:1rem;text-align:center;margin-top:1rem;border-top:4px solid rgba(255,255,255,0.06)}
+/* cookie */
+#cookieBanner{position:fixed;left:1rem;right:1rem;bottom:4rem;background:#fff;padding:.9rem;border-radius:10px;box-shadow:0 8px 30px rgba(0,0,0,0.12);display:flex;gap:1rem;align-items:center;justify-content:space-between;z-index:999}
+#cookieBanner .text{flex:1}
+#privacyBar{position:fixed;bottom:0;left:0;right:0;background:rgba(11,34,33,0.95);color:#fff;padding:.5rem 1rem;display:flex;gap:.6rem;align-items:center;justify-content:center;z-index:998;flex-wrap:wrap}
+#privacyBar a{color:#fff;text-decoration:underline}
+@media(max-width:620px){header h1{font-size:1.5rem}.hero-card{flex-direction:column;align-items:flex-start}.hero-card img{width:100%;height:160px}}
+</style>
+</head>
+<body>
+
+<header role="banner">
+  <div class="container">
+    <h1>Estação Lapa — Bar & Restaurante</h1>
+    <p>Rua Eng Aubertin, 57 • Lapa de Baixo, São Paulo — Aberto todos os dias</p>
+    <div class="cta-row" role="group" aria-label="Ações">
+      <!-- SUBSTITUA o número de WhatsApp abaixo no formato internacional (ex: 5511XXXXXXXX) -->
+      <a class="btn btn-green" href="https://wa.me/551138300000" target="_blank" rel="noopener noreferrer">💬 Pedir / Reservar (WhatsApp)</a>
+      <!-- SUBSTITUA tel: -->
+      <a class="btn btn-outline" href="tel:+551138300000">☎️ Ligar Agora</a>
+    </div>
+  </div>
+</header>
+
+<main class="container" role="main">
+  <section class="section hero-card" aria-labelledby="intro">
+    <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=800&q=80" alt="Restaurante Estação Lapa">
+    <div>
+      <h2 id="intro">Bem-vindo à Estação Lapa</h2>
+      <p class="lead">Bar e restaurante com pratos caseiros, petiscos, porções e drinks elaborados. Ambiente aconchegante na Lapa de Baixo — ótimo para almoço, happy hour e jantares.</p>
+      <p class="small"><strong>Razão Social:</strong> Estacao Lapa Bar e Restaurante LTDA • <strong>CNPJ:</strong> 44.129.507/0001-15</p>
+    </div>
+  </section>
+
+  <section class="section two-col" aria-labelledby="main-content">
+    <div>
+      <article class="card" id="cardapio">
+        <h2>Nosso Cardápio — Destaques</h2>
+        <p class="small">Pratos preparados com ingredientes frescos. Abaixo alguns favoritos — personalize com seus pratos reais.</p>
+        <div class="menu-grid">
+          <div class="menu-item"><h3>Feijoada</h3><div class="small">Porção individual / marmitex</div></div>
+          <div class="menu-item"><h3>Petisco Estação</h3><div class="small">Iscas, fritas e molhos da casa</div></div>
+          <div class="menu-item"><h3>Hambúrguer Artesanal</h3><div class="small">Pão brioche, queijo e bacon</div></div>
+          <div class="menu-item"><h3>Porção de Costela</h3><div class="small">Assada lentamente, suculenta</div></div>
+          <div class="menu-item"><h3>Prato Executivo</h3><div class="small">Opção rápida para almoço</div></div>
+          <div class="menu-item"><h3>Drinks & Caipirinhas</h3><div class="small">Clássicos e autorais</div></div>
+        </div>
+      </article>
+
+      <article class="card section" id="promos">
+        <h2>Promoções</h2>
+        <ul class="small">
+          <li>Happy Hour — 17h às 19h: 20% em porções selecionadas.</li>
+          <li>Quarta-feira: Prato executivo com desconto.</li>
+        </ul>
+        <p class="small">Promos sujeitas a alteração — confirme pelo WhatsApp.</p>
+      </article>
+
+      <article class="card section" id="galeria">
+        <h2>Galeria</h2>
+        <div class="gallery">
+          <img src="https://images.unsplash.com/photo-1541542684-5f0b4a8abf1e?auto=format&fit=crop&w=800&q=80" alt="Prato 1">
+          <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&w=800&q=80" alt="Prato 2">
+          <img src="https://images.unsplash.com/photo-1499964580663-3a2f1d2f4f0a?auto=format&fit=crop&w=800&q=80" alt="Ambiente">
+          <img src="https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=800&q=80" alt="Drink">
+        </div>
+      </article>
+
+      <article class="card section" id="reservas">
+        <h2>Reservas & Pedidos</h2>
+        <p class="small">Reserve sua mesa ou solicite retirada/entrega por WhatsApp. Use o formulário abaixo para envio de pedido ou pedido rápido.</p>
+
+        <form id="leadForm" onsubmit="return handleSubmit(event)" class="section" novalidate>
+          <div class="form-row">
+            <div style="flex:1">
+              <label for="name">Nome</label>
+              <input id="name" name="name" required placeholder="Seu nome">
+            </div>
+            <div style="width:200px">
+              <label for="phone">Telefone / WhatsApp</label>
+              <input id="phone" name="phone" type="tel" required placeholder="+55 (11) 9xxxx-xxxx">
+            </div>
+          </div>
+
+          <div style="margin-top:.6rem">
+            <label for="type">Tipo de solicitação</label>
+            <select id="type" name="type">
+              <option>Reserva de mesa</option>
+              <option>Pedido para retirada</option>
+              <option>Pedido para delivery (parceiro)</option>
+              <option>Orçamento / Outros</option>
+            </select>
+          </div>
+
+          <div style="margin-top:.6rem">
+            <label for="message">Detalhes</label>
+            <textarea id="message" name="message" rows="4" placeholder="Data, horário, pratos desejados..."></textarea>
+          </div>
+
+          <div style="margin-top:.6rem;display:flex;gap:.6rem;align-items:center">
+            <input id="consent" name="consent" type="checkbox" required>
+            <label for="consent" class="small">Concordo em receber mensagens comerciais relacionadas ao meu pedido e li a <a href="#privacy">Política de Privacidade</a> e os <a href="#terms">Termos de Uso</a>.</label>
+          </div>
+
+          <div style="margin-top:.8rem;display:flex;gap:.6rem;flex-wrap:wrap">
+            <button class="btn btn-green" type="submit">Enviar / Abrir WhatsApp</button>
+            <a class="btn btn-outline" href="tel:+551138300000">Ligar Agora</a>
+          </div>
+
+          <p id="formMessage" class="small" style="margin-top:.6rem;color:var(--muted)"></p>
+        </form>
+      </article>
+
+    </div>
+
+    <aside class="card contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contato & Localização</h2>
+      <dl>
+        <dt class="small"><strong>Razão Social</strong></dt><dd>Estacao Lapa Bar e Restaurante LTDA</dd>
+        <dt class="small"><strong>CNPJ</strong></dt><dd>44.129.507/0001-15</dd>
+        <dt class="small"><strong>Endereço</strong></dt><dd>Rua Eng Aubertin, 57 — Conj 2, Lapa de Baixo, São Paulo — SP, CEP 05068-070</dd>
+        <dt class="small"><strong>Telefone</strong></dt><dd><a href="tel:+551138300000">+55 (11) 3830-0000</a></dd>
+        <dt class="small"><strong>E-mail</strong></dt><dd><a href="mailto:ba****@**.com.br">ba****@**.com.br</a></dd>
+        <dt class="small"><strong>Horário</strong></dt><dd>Seg-Sex 11:00–15:00 / 18:00–23:00 • Sáb-Dom 12:00–23:00</dd>
+      </dl>
+
+      <div style="margin-top:.8rem">
+        <iframe style="width:100%;height:220px;border:0;border-radius:8px" loading="lazy"
+          src="https://www.google.com/maps?q=Rua%20Eng%20Aubertin%2057%20São%20Paulo&output=embed" title="Mapa Estação Lapa"></iframe>
+      </div>
+    </aside>
+  </section>
+
+  <section class="section card" id="terms" aria-labelledby="terms-title">
+    <h2 id="terms-title">Termos de Uso — Estação Lapa Bar e Restaurante</h2>
+    <p class="small"><strong>Vigência:</strong> a partir de 04/11/2021</p>
+    <h3>1. Escopo</h3>
+    <p class="small">Estes termos regulam o uso do site e os serviços oferecidos (reservas, pedidos, atendimento presencial). A contratação de serviços e consumo ocorrem presencialmente no estabelecimento.</p>
+    <h3>2. Reservas</h3>
+    <p class="small">Reservas são confirmadas mediante contato telefônico/WhatsApp. Em caso de no-show sem aviso prévio, a casa reserva-se o direito de cobrar taxa conforme política interna.</p>
+    <h3>3. Pagamentos</h3>
+    <p class="small">Aceitamos pagamentos presenciais: cartão, dinheiro e transferências. Em pedidos via parceiros de delivery, as condições seguem as regras do parceiro.</p>
+    <h3>4. Alterações</h3>
+    <p class="small">Reservamo-nos o direito de alterar preços, horários e estes termos; alterações relevantes serão publicadas nesta página.</p>
+  </section>
+
+  <section class="section card" id="privacy" aria-labelledby="privacy-title">
+    <h2 id="privacy-title">Política de Privacidade & LGPD</h2>
+    <p class="small"><strong>Controlador:</strong> Estacao Lapa Bar e Restaurante LTDA — CNPJ 44.129.507/0001-15</p>
+    <h3>1. Dados coletados</h3>
+    <p class="small">Coletamos nome, telefone, e-mail e mensagens enviadas via formulário/WhatsApp para atender reservas e pedidos. Também usamos cookies funcionais e analíticos.</p>
+    <h3>2. Finalidade</h3>
+    <p class="small">Usamos os dados para confirmar reservas, contato sobre pedidos, emissão de nota fiscal quando aplicável e melhorar a experiência do site.</p>
+    <h3>3. Base legal</h3>
+    <p class="small">Tratamos dados com base no consentimento do titular e para execução de contrato/obrigação legal quando necessário.</p>
+    <h3>4. Direitos</h3>
+    <p class="small">Titulares podem solicitar acesso, correção, portabilidade, eliminação ou revogação do consentimento pelo e-mail: <a href="mailto:ba****@**.com.br">ba****@**.com.br</a>.</p>
+  </section>
+
+</main>
+
+<footer class="footer" role="contentinfo">
+  © <span id="year"></span> Estacao Lapa Bar e Restaurante LTDA • Rua Eng Aubertin, 57 — Conj 2, Lapa de Baixo • São Paulo — SP
+</footer>
+
+<!-- Cookie banner -->
+<div id="cookieBanner" style="display:none" role="dialog" aria-live="polite">
+  <div class="text">
+    <strong>Usamos cookies</strong>
+    <div class="small">Este site usa cookies para funcionalidade e análises. Leia nossa <a href="#privacy">Política de Privacidade</a>.</div>
+  </div>
+  <div style="display:flex;gap:.5rem;align-items:center">
+    <button class="btn btn-green" id="acceptCookies">Aceitar</button>
+    <button class="btn btn-outline" id="declineCookies">Recusar</button>
+  </div>
+</div>
+
+<!-- Privacy bar -->
+<div id="privacyBar" role="contentinfo">
+  <span>© <span id="barYear"></span> Estação Lapa —</span>
+  <a href="#privacy">Política de Privacidade</a> |
+  <a href="#terms">Termos de Uso</a> |
+  <a href="#contact">Contato</a>
+</div>
+
+<script>
+  // fill years
+  const y=new Date().getFullYear(); document.getElementById('year').textContent=y; document.getElementById('barYear').textContent=y;
+
+  // cookie logic
+  (function(){
+    const key='estacaolapa_cookie';
+    const banner=document.getElementById('cookieBanner');
+    if(!localStorage.getItem(key)) banner.style.display='flex';
+    document.getElementById('acceptCookies').onclick=function(){localStorage.setItem(key,'accepted'); banner.style.display='none'}
+    document.getElementById('declineCookies').onclick=function(){localStorage.setItem(key,'declined'); banner.style.display='none'}
+  })();
+
+  // simple form handler: validate and open WhatsApp with prefilled message (replace or extend with backend)
+  function handleSubmit(e){
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const phone=document.getElementById('phone').value.trim();
+    const type=document.getElementById('type').value;
+    const message=document.getElementById('message').value.trim();
+    const consent=document.getElementById('consent').checked;
+    const fm=document.getElementById('formMessage');
+    if(!name||!phone||!consent){ fm.textContent='Por favor preencha nome, telefone e aceite a política.'; return false; }
+    // WhatsApp fallback (substitua o número abaixo pelo real)
+    const wa='https://wa.me/551138300000?text='+encodeURIComponent(`Olá, sou ${name}. Solicitação: ${type}. Detalhes: ${message}. Tel: ${phone}`);
+    window.open(wa,'_blank');
+    fm.textContent='A solicitação foi aberta no WhatsApp. Entraremos em contato em breve.';
+    return false;
+  }
+</script>
+</body>
+</html>
